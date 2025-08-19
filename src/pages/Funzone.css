@@ -1,0 +1,48 @@
+.funzone-container {
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: powderblue;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+.wheel-wrapper {
+  position: relative;
+  margin: 30px auto;
+  width: 400px;
+  height: 400px;
+}
+
+.arrow {
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 30px solid red;
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(25%);
+  z-index: 10;
+  rotate: 180deg;
+}
+
+.spin-btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.result {
+  margin-top: 25px;
+  font-size: 1.4rem;
+  color: #222;
+}
+
+
+
